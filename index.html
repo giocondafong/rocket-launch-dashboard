@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Launch Control | Live Rocket Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-icon">🚀</div>
+      <div class="logo-text">
+        <h1>LAUNCH CONTROL</h1>
+        <span>Live Mission Dashboard</span>
+      </div>
+    </div>
+    <div class="header-meta">
+      <div class="live-badge">
+        <div class="live-dot"></div>
+        LIVE
+      </div>
+      <div class="utc-clock">UTC <span id="utc-time">--:--:--</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="next-launch-hero" id="hero-section">
+    <div class="hero-label">Next Launch</div>
+    <div id="hero-content">
+      <div class="loader">
+        <div class="loader-rocket">🚀</div>
+        <div class="loader-text">Acquiring telemetry...</div>
+        <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-header">
+    <div class="section-title">Upcoming Launches</div>
+    <div class="launch-count" id="launch-count">Loading...</div>
+  </div>
+
+  <div class="launches-grid" id="launches-grid"></div>
+</main>
+
+<footer>
+  Data sourced from <a href="https://thespacedevs.com/" target="_blank" rel="noopener">The Space Devs Launch Library 2</a>
+  &nbsp;·&nbsp; Updates every 5 minutes &nbsp;·&nbsp; Built for Launch Control
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
